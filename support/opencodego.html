@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support — OpenCode Client · Saluton Apps</title>
+<style>
+:root{--bg:#faf8f6;--fg:#222;--muted:#666;--accent:#6d4aff;--border:#e5e0da;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65;padding:2rem .8rem 4rem;max-width:46rem;margin:0 auto;}
+h1{font-size:1.8rem;margin-bottom:.6rem;} h2{font-size:1.15rem;margin:1.6rem 0 .6rem;}
+p{margin:.6rem 0;} ul{margin:.6rem 0 .6rem 1.2rem;} li{margin:.3rem 0;}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);}
+.meta{color:var(--muted);font-size:.9rem;margin:.4rem 0 1.2rem;}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.4rem 1.6rem;margin:.8rem 0;}
+code{background:#f1eef8;padding:.1rem .3rem;border-radius:4px;}
+footer{color:var(--muted);font-size:.85rem;margin-top:2.4rem;border-top:1px solid var(--border);padding-top:1.2rem;}
+</style></head>
+<body>
+<h1>Support — OpenCode Client</h1>
+<p class="meta">Unofficial client for OpenCode · Last updated 2026-11-23</p>
+
+<div class="card">
+<h2>Quick start</h2>
+<ol>
+<li>Run OpenCode on your Mac or Linux server.</li>
+<li>Expose the server over LAN, Tailscale, or HTTPS. Do not expose an unauthenticated server to the public internet.</li>
+<li>Open the app, scan an <code>opencode pair</code> QR code or enter the server address and password.</li>
+<li>Approve requests from the Inbox, lock screen, or Live Activity.</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>Try the app without a server</h2>
+<p>Tap <b>Try the demo</b> on the connection screen. Demo data never leaves the device and can be exited at any time.</p>
+</div>
+
+<div class="card">
+<h2>Push notifications</h2>
+<p>Push is optional. In Settings, configure a relay URL and bearer token, then tap <b>Register this device</b>. The relay only sends notifications; it cannot execute commands on your OpenCode server.</p>
+</div>
+
+<div class="card">
+<h2>Common problems</h2>
+<ul>
+<li><b>Cannot connect:</b> confirm the phone can reach the server; Tailscale must be on for both devices, or use an HTTPS tunnel. Check the server password.</li>
+<li><b>QR code expired:</b> pairing codes are one-time and expire after five minutes. Run <code>opencode pair</code> again.</li>
+<li><b>No notifications:</b> allow notifications in iOS Settings, confirm the relay is running, and re-register the device.</li>
+<li><b>High-risk warning:</b> review destructive commands carefully; the app adds a second confirmation.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Privacy</h2>
+<p>See the <a href="../privacy/opencodego.html">Privacy Policy</a>. Source code and issue tracker: <a href="https://github.com/">GitHub</a> (link to be added).</p>
+</div>
+
+<div class="card">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:ghc256@163.com">ghc256@163.com</a></p>
+</div>
+<footer>© 2026 Saluton Apps · OpenCode is an open-source project by Anomaly. This app is unofficial.</footer>
+</body></html>
